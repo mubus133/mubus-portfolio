@@ -179,15 +179,32 @@
             <h2 class="section-title">My Projects</h2>
             <div class="projects-container">
                 <div class="project-card ">
-                    <img src="https://placehold.co/600x400/5e3bee/FFFFFF?text=E-Commerce+App" alt="E-Commerce App" class="project-img">
+                    <img src="project1.png" alt="E-Commerce App" class="project-img">
                     <div class="project-content">
-                        <h3 class="project-title">E-Commerce Platform</h3>
-                        <p>A full-featured e-commerce website with product catalog, shopping cart, and payment integration.</p>
+                        <h3 class="project-title">Extension Explorer</h3>
+                        <p>Managing your browser extensions easily with simple and clean dashboard UI.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Html</span>
+                            <span class="tech-tag">CSS3</span>
                             <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Bootstrap</span>
-                            <span class="tech-tag">Stripe API</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="https://extension-acrd.vercel.app/" class="btn btn-primary">Live Demo</a>
+                            <a href="https://github.com/mubus133/extension-acrd" class="btn btn-outline-primary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="project2.png" alt="Task Manager" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title">Ushab Building Material Website</h3>
+                        <p>A Landing page for Ushab Business selling all kins of building materials.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Boostrap</span>
                         </div>
                         <div class="project-links">
                             <a href="#" class="btn btn-primary">Live Demo</a>
@@ -196,32 +213,15 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <img src="https://placehold.co/600x400/5e3bee/FFFFFF?text=Task+Manager" alt="Task Manager" class="project-img">
+                    <img src="product.png" alt="Weather App" class="project-img">
                     <div class="project-content">
-                        <h3 class="project-title">Task Management App</h3>
-                        <p>A productivity application for creating, organizing, and tracking tasks with user authentication.</p>
+                        <h3 class="project-title">E-Commerce Website</h3>
+                        <p>A responsive E-commerce website for selling Tech-Gadget</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Flask</span>
-                            <span class="tech-tag">SQLAlchemy</span>
-                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Html</span>
                             <span class="tech-tag">CSS3</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-primary">Live Demo</a>
-                            <a href="#" class="btn btn-outline-primary">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="https://placehold.co/600x400/5e3bee/FFFFFF?text=Weather+App" alt="Weather App" class="project-img">
-                    <div class="project-content">
-                        <h3 class="project-title">Weather Dashboard</h3>
-                        <p>A responsive weather application that displays current and forecasted weather conditions for any location.</p>
-                        <div class="project-tech">
                             <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">API</span>
-                            <span class="tech-tag">HTML5</span>
-                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Python</span>
                         </div>
                         <div class="project-links">
                             <a href="#" class="btn btn-primary">Live Demo</a>
@@ -316,19 +316,19 @@
                     </div>
                 </div>
                 <div class="contact-form">
-                    <form id="contactForm">
+                    <form id="contactForm" action="https://formspree.io/f/mzzjboqg" method="POST">
                         <div class="form-group">
-                            <input type="text" class="form-control" id="name" placeholder=" " required>
+                            <input type="text" class="form-control" name="name" id="name" placeholder=" " required>
                             <label for="name" class="form-label">Your Name</label>
                             <div class="error-message" id="name-error">Please enter your name</div>
                         </div>
                         <div class="form-group">
-                            <input type="email" class="form-control" id="email" placeholder=" " required>
+                            <input type="email" class="form-control" name="email" id="email" placeholder=" " required>
                             <label for="email" class="form-label">Your Email</label>
                             <div class="error-message" id="email-error">Please enter a valid email</div>
                         </div>
                         <div class="form-group">
-                            <textarea class="form-control" id="message" rows="5" placeholder=" " required></textarea>
+                            <textarea class="form-control" name="message" id="message" rows="5" placeholder=" " required></textarea>
                             <label for="message" class="form-label">Your Message</label>
                             <div class="error-message" id="message-error">Please enter your message</div>
                         </div>
@@ -393,6 +393,7 @@
     <!-- Particles.js -->
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script src="script.js"></script>
+    
 </body>
 </html>
 

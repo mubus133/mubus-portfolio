@@ -45,7 +45,7 @@
             transition: var(--transition);
         }
 
-        /* Custom Scrollbar */
+        
         ::-webkit-scrollbar {
             width: 10px;
         }
@@ -801,7 +801,6 @@
     }
 }
 
-/* Hide loader when content is loaded */
 body.loaded .loader {
     opacity: 0;
     visibility: hidden;
