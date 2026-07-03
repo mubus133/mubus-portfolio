@@ -418,7 +418,7 @@
             box-shadow: var(--card-shadow);
             transition: var(--transition);
             position: relative;
-            width: 250px;
+            width: 100%;
         }
 
         .project-card:hover {
